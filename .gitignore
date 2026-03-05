@@ -1,0 +1,30 @@
+# 《西游行》根目录 .gitignore
+# 策划文档与 西游行/ 工程同仓管理
+
+# Godot
+西游行/.godot/
+西游行/.import/
+*.translation
+
+# 构建与导出
+*.exe
+*.pck
+*.zip
+export/
+build/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# 本地/临时
+*.log
+.cache/
+tmp/
+temp/
+
+# 可选：大型二进制或未定资源
+# 西游行/assets/raw/
