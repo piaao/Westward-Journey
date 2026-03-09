@@ -8,24 +8,28 @@
 steam游戏-西游行/
 ├── README.md                    # 本文件
 ├── .gitignore                   # 根目录 Git 忽略规则
-├── 项目迭代排期与分工.md         # 迭代排期与分工（项目经理）
-├── Steam主策划案.md              # 主策划案
-├── 文案设计-Steam版.md           # 文案与本地化
-├── 数值设计-Steam版.md           # 数值体系与配置
-├── 关卡场景设计-Steam版.md       # 章节场景与节点
-├── 玩家模拟评测报告*.md         # 评测与反馈
+├── 策划/                        # 策划文档
+│   ├── Steam主策划案.md
+│   ├── 关卡场景设计-Steam版.md
+│   ├── 数值设计-Steam版.md
+│   └── 文案设计-Steam版.md
+├── 设计/                        # 设计文档与规范
+│   ├── 西游行设计规范指南.md
+│   ├── 西游行游戏架构设计.md
+│   └── 立项验证-*（样片 Brief、目录说明等）
+├── 项目排期/
+│   └── 项目迭代排期与分工.md
+├── 玩家测评/                    # 评测与反馈
 ├── AI独立开发Steam游戏-从0到1完全指南.md
-└── 西游行/                      # Godot 4.x 工程
-    ├── project.godot
-    ├── .gitignore               # 工程内忽略（.godot 等）
-    ├── scenes/                 # 场景 (.tscn)
-    ├── scripts/                # GDScript
-    ├── assets/                 # 美术与音频资源
-    │   ├── sprites/
-    │   ├── tilesets/
-    │   ├── ui/
-    │   └── audio/
-    └── resources/              # 配置与数据（数值/文案等）
+└── 西游行/                      # Godot 4.x 2D 工程
+    ├── project.godot            # 480×270 内部分辨率、输入映射
+    ├── scenes/main/main_menu.tscn
+    ├── scripts/main/main_menu.gd
+    ├── assets/
+    │   ├── characters/heroes/   # 英雄精灵（含 wukong 样片）
+    │   ├── tilesets/ch1_changan/# 第一章场景样片
+    │   ├── ui/ fonts/ audio/
+    └── resources/               # Resource 配置
 ```
 
 ## 快速开始
